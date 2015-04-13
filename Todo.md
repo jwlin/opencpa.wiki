@@ -3,3 +3,4 @@
 * 各類科開缺趨勢
 * filter 移到 DB 內
 * Django 1.8
+* 「關於」移到 footer
